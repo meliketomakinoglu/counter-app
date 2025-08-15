@@ -28,3 +28,26 @@ git clone https://github.com/meliketomakinoglu/counter-app.git
 cd counter-app
 npm install
 npm start
+```
+
+---
+
+## 🎮 Kullanım
+
+- `+` butonuna basarak sayacı artırabilirsiniz.
+- `-` butonuna basarak sayacı azaltabilirsiniz.
+- `SIFIRLA` butonuna basarak sayacı sıfırlayabilirsiniz.
+
+---
+
+## 🎨 Tasarım
+
+- Arka planda sağ üstte ve sol altta kalp şekilleri CSS ile çizilmiştir.
+- Renkler ve fontlar modern bir görünüm için seçilmiştir.
+
+---
+
+## 🤝 Katkı
+
+Katkıda bulunmak isterseniz, pull request gönderebilirsiniz.
+
