@@ -6,7 +6,7 @@ React ile geliştirilmiş, arka planda CSS ile çizilmiş kalpler bulunan basit 
 
 ## Demo
 
-[Canlı Demo (GitHub Pages)](https://meliketomakinoglu.github.io/counter-app)
+[Canlı Demo (GitHub Pages)](https://meliketomakinoglu.github.io/counter-app/)
 
 ## Özellikler
 
